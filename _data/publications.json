@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-14T04:45:30.646Z",
+  "total_citations": 7,
+  "papers": [
+    {
+      "id": "2026-pub-4",
+      "title": "CulSTAR: Mitigating Cultural Drift through Dynamic Cultural Memory and Stage-Aware Reinforcement",
+      "citations": null,
+      "semantic_scholar": null
+    },
+    {
+      "id": "2026-pub-3",
+      "title": "LibMoE: A Library for comprehensive benchmarking Mixture of Experts in Large Language Models",
+      "citations": null,
+      "semantic_scholar": null
+    },
+    {
+      "id": "2026-pub-2",
+      "title": "RegioZH: Unveiling Comprehension Disparities across Regional Chinese Varieties in LLMs",
+      "citations": null,
+      "semantic_scholar": null
+    },
+    {
+      "id": "2026-pub-1",
+      "title": "CultureConverse: A Multilingual Multi-turn Simulation Harness for Culturally Grounded Assistance in East and Southeast Asia",
+      "citations": null,
+      "semantic_scholar": null
+    },
+    {
+      "id": "2025-pub-2",
+      "title": "On DeepSeekMoE: Statistical Benefits of Shared Experts and Normalized Sigmoid Gating",
+      "citations": 7,
+      "semantic_scholar": {
+        "paper_id": "cf85ad02177fad12bc7f810921c95e90cae021d2",
+        "external_ids": {
+          "DBLP": "journals/corr/abs-2505-10860",
+          "ArXiv": "2505.10860",
+          "DOI": "10.48550/arXiv.2505.10860",
+          "CorpusId": 278714827
+        }
+      }
+    },
+    {
+      "id": "2025-pub-1",
+      "title": "CodeMMLU: A Multi-Task Benchmark for Assessing Code Understanding Capabilities of CodeLLMs",
+      "citations": null,
+      "semantic_scholar": null
+    }
+  ]
+}

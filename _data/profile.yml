@@ -1,0 +1,71 @@
+primary_name: "Tien-Thong Doan"
+secondary_name: ""
+navbar_name: ""
+
+positions:
+- logo: /assets/images/badges/sutd.png  # Logo is optional
+  name: Research Assistant, Singapore University of Technology and Design (SUTD)
+# - name: Position 2 without logo
+
+
+email: "doantienthongbku@gmail.com"
+cv_link: /assets/files/Thong-Doan-Tien-CV.pdf
+gscholar: Khxl8toAAAAJ
+github: doantienthongbku
+twitter: taft_doan
+# wechat_qrcode: /assets/images/etc/wechat.jpg
+# wechat_prompt: >-
+#   Please tell me your <strong>name</strong> and <strong>affiliation</strong> (current or past) when adding my wechat. Thanks!
+linkedin: doan-tien-thong
+# orcid: 0000-0000-0000-0000
+
+short_bio: >-
+  <p>
+    Hi, I am Tien-Thong Doan, a Research Assistant at the <a href="https://www.sutd.edu.sg/">Singapore University of Technology and Design (SUTD)</a>, working with <a href="https://www.roylee.sg/">Prof. Roy Ka-Wei Lee</a> in the <a href="https://www.socialai.studio/">Social AI Studio</a>.
+    Previously, I was an AI Research Resident in the <a href="https://www.fpt-aic.com/en/ai-residency">AI Residency Program</a> at the FPT Software AI Center, advised by <a href="https://scholar.google.com/citations?user=WC7Bu_kAAAAJ&hl=en">Dr. Quang Pham</a>, where I worked on Mixture-of-Experts and vision-language models.
+    I received my B.Eng. in Control Engineering and Automation from <a href="https://hcmut.edu.vn/en">Ho Chi Minh City University of Technology (HCMUT), VNU-HCM</a>, in 2024. <br>
+    My research interests are multimodal and multilingual reasoning in vision-language models, extending to agentic systems that reason reliably across languages and modalities.
+  </p>
+
+portrait_url: /assets/images/photos/profile.jpg
+# portrait_caption: >-
+#   Photo by Manja Vitolic on Unsplash (this caption is optional, comment it out to disable).
+
+education:
+- name: Ho Chi Minh City University of Technology (HCMUT), VNU-HCM
+  logo: /assets/images/badges/hcmut.png
+  position: B.Eng. in Control Engineering and Automation
+  date: 2019 - 2024
+
+experience:
+- name: Singapore University of Technology and Design (SUTD)
+  logo: /assets/images/badges/sutd.png
+  dept: Social AI Studio
+  position: Research Assistant
+  date: Oct. 2025 - Present
+- name: FPT Software AI Center
+  logo: /assets/images/badges/fpt.png
+  dept: AI Residency Program
+  position: AI Research Resident
+  date: Jun. 2024 - Oct. 2025
+- name: Ho Chi Minh City University of Technology (HCMUT), VNU-HCM
+  logo: /assets/images/badges/hcmut.png
+  dept: VAS Laboratory
+  position: Undergraduate Research Student
+  date: Dec. 2022 - Dec. 2023
+
+awards:
+- name: Academic Encouragement Scholarship, VNU-HCM
+  date: 2021, 2023
+- name: >-
+    1st Potential Prize, <a href="https://en.vietnamplus.vn/uavs-competition-calls-for-innovative-technological-ideas-post205551.vnp" target="_blank">UAVS Hackatrix - Fix the Glitch Competition</a>
+    (<a href="https://drive.google.com/file/d/1TwUKP6sTa0bWXV_E_VH7VmpVzGNVRq58/view" target="_blank">Certificate</a>)
+  date: 2021
+- name: >-
+    Top 5 Vietnam, <a href="https://news.microsoft.com/apac/2020/01/17/creating-inclusiveness-at-our-first-ai-for-accessibility-hackathon-in-asia-pacific/" target="_blank">Microsoft APAC AI for Accessibility Virtual Hackathon</a>
+    (<a href="https://drive.google.com/file/d/1X254nK0sp-VGnbtALp_ZchbbhO7xVNOG/view" target="_blank">Certificate</a>)
+  date: 2020
+- name: <a href="https://vietseeds.org/" target="_blank">VietSeeds</a> Full Undergraduate Scholarship
+  date: 2019 - 2023
+- name: TA Scholarship, Mirae Asset Scholarship, Saccramento Scholarship
+  date: 2020, 2021, 2022

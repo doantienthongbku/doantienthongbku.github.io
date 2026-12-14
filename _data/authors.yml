@@ -1,0 +1,12 @@
+# Keys must match the author strings in _publications/**/*.md exactly
+# (a trailing * or # in a publication marks equal contribution / corresponding author).
+# Optional fields: name (display override), url, bold.
+
+"Thong T. Doan":
+  bold: true
+
+"Roy Ka-Wei Lee":
+  url: https://www.roylee.sg/
+
+"Quang Pham":
+  url: https://scholar.google.com/citations?user=WC7Bu_kAAAAJ&hl=en
